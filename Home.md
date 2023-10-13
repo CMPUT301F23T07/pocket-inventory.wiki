@@ -5,7 +5,7 @@ Welcome to the pocket-inventory wiki!
 ## Project
 ### Part 0
 Team:
-| Username  | Full Name              |
+| CCID.     | Full Name              |
 |-----------|------------------------|
 | jesugben  | Jesugbenga Omoniwa     |
 | kovvuru   | Hanisha Kovvuru        |
