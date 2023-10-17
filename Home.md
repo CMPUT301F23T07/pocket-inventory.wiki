@@ -1,9 +1,6 @@
 Welcome to the pocket-inventory wiki!
 
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7205633)
-## Meeting Minutes
-
-
 
 ## Project
 ### Part 0
