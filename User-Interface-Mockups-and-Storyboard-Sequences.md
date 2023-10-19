@@ -1,9 +1,6 @@
 ## User Interface Mockups
 
 
-
-
-
 <table>
   <tr>
     <td align="center">
@@ -66,32 +63,101 @@ US 02.03.01</p>
 
 <tr>
     <td align="center">
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/f5dbed83-6a81-48f8-9d9d-5cd5ebf4013e" alt="Image 7" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/c200c9da-57a1-42ee-aff9-98716861347e" alt="Image 7" 
        width="200px"><br>
-       <h2>Add/Edit Item Screen</h2>
+       <h2>Sort Items Screen</h2>
        This screen allows the user to add or edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
 <br><br>
-<p>US 01.01.01 <br>
-US 01.02.01<br>
-US 01.03.01</p>
+<p>US 03.04.01 <br>
+US 02.04.01
+</p>
 
 </td>
 <td align="center">
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/9f357752-ff47-43ee-aace-80bf5b920ea1" alt="Image 8" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/867f49d9-17c1-4f43-ae20-b020a8113618" alt="Image 8" 
        width="200px"><br>
-       <h2>Date Selector</h2>
+       <h2>Filter Items Screen</h2>
        The date selector fragment will assist our users in easily filling out dates on the item forms.
+<br><br>
+<p>US 02.05.01 <br>
+US 02.06.01<br>
+US 02.07.01</p>
     </td>
 
 <td align="center">
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/5013aa68-135d-4922-8e98-27fd34c6742b" alt="Image 9" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/141f291c-2104-496f-90c5-e740f6c6e750" alt="Image 9" 
        width="200px"><br>
-       <h2>Delete Item(s) Screen</h2>
-       This screen allows the user select and delete items from their pocket inventory.
+       <h2>Add Tag(s) to selection</h2>
+       This screen allows the user to select items and conveniently add a set of tags to them.
 <br><br>
-<p>US 01.04.01 <br>
-US 02.03.01</p>
+<p>US 03.01.01 <br>
+US 03.02.01</p>
     </td>
   </tr>
 
+
+
+<tr>
+    <td align="center">
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/0b2b4d79-3dec-4eaa-9a76-6c4cf082cbb8" alt="Image 10" 
+       width="200px"><br>
+       <h2>Scan Description From Barcode Screen</h2>
+       This screen allows the user to scan a barcode for the item they are currently adding. The item's description will be automatically filled out.
+<br><br>
+<p>US 05.02.01
+</p>
+
+</td>
+<td align="center">
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/3bc3434d-7d81-4db6-8cf6-27f8f490450c" alt="Image 11" 
+       width="200px"><br>
+       <h2>Scan Serial Number Screen</h2>
+       This screen allows the user to scan a serial number from an image to automatically have it filled out in the add/edit screen.
+<br><br>
+<p>US 05.01.01 </p>
+</td>
+
+<td align="center">
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/fb3d9732-d8f6-4d87-a2da-b4e5d1b9d6ea" alt="Image 12" 
+       width="200px"><br>
+       <h2>Upload Image Selector</h2>
+       Give the user the option to either upload an image from their gallery or capture an image with the camera.
+<br><br>
+<p>US 04.01.01 <br>
+US 04.02.01</p>
+    </td>
+  </tr>
+
+
+<tr>
+    <td align="center">
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/0b2b4d79-3dec-4eaa-9a76-6c4cf082cbb8" alt="Image 13" 
+       width="200px"><br>
+       <h2>Capture Image Screen</h2>
+       This screen allows the user to capture an image in the app and have it uploaded to their item's attributes.
+<br><br>
+<p>US 04.01.01
+</p>
+</td>
+
+<td align="center">
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/790199b6-c093-462d-8373-77806824ba56" alt="Image 13" 
+       width="200px"><br>
+       <h2>Select Items Screen</h2>
+       This screen allows the user to long hold an item to initiate the selection process. Any number of items can be selected at once with the option to either delete or add tags to them all.
+<br><br>
+<p>US 03.03.01 <br>
+US 02.03.01
+</p>
+</td>
+  </tr>
+
 </table>
+
+
+
+
+## Storyboard Sequences
+![login_flow](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/4b3c2f55-8114-4278-9932-9ffcef1bfd77)
+
+
