@@ -160,7 +160,8 @@ US 02.03.01
 ## Storyboard Sequences
 ![login_flow](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/4b3c2f55-8114-4278-9932-9ffcef1bfd77)
 
-![add_item_flow](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/312c857a-ee24-43a0-b53b-e5e1536c7e87)
+
+![Frame 2608249 (2)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/7e89a9e0-031f-48a6-a16f-09e696bd2ae2)
 
 
 
