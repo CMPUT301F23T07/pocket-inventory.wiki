@@ -4,7 +4,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ITEMS          | - Keeps a brief description of the item<br>- Keeps a date of purchase/acquisition of the item<br>- Keeps make of the item<br>- Keeps model of the item<br>- Keeps serial number of the item (if applicable)<br>- Keeps estimated value of the item<br>- Keeps comments of the item<br>- Keeps tags of the item<br>- Keeps the photograph of the item | Item                        |
+| Item          | - Keeps a brief description of the item<br>- Keeps a date of purchase/acquisition of the item<br>- Keeps make of the item<br>- Keeps model of the item<br>- Keeps serial number of the item (if applicable)<br>- Keeps estimated value of the item<br>- Keeps comments of the item<br>- Keeps tags of the item<br>- Keeps the photograph of the item - Keeps tags associated with the item<br>| Tag                        |
 
 #### ItemDB
 
