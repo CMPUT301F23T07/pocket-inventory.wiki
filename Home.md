@@ -20,7 +20,7 @@ Team:
 ### Part 2
 1. [Description](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7205637)
 2. [Product Backlog]()
-3. [User Interface Mockups and Storyboard Sequences]()
+3. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 4. [Object-Oriented Analysis]()
 
 
