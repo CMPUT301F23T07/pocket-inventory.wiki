@@ -41,9 +41,6 @@
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | HomePageActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Displays total estimated value from ItemsTotalValue<br>- Provides options for filtering, sorting, adding tags, and editing items<br>- Allows user to add new items and photographs<br>- Allows user to select, sort, and filter items | ItemManageStorage, ItemsTotalValue, Item, ItemUpdateActivity, ItemDeleteActivity, ItemFilterFragment, ItemSelectActivity, ItemSortFragment, ItemAddPhotograph |
 
-## Additional Classes and Responsibilities
-
-
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
