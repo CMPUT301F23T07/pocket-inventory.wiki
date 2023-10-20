@@ -1,77 +1,89 @@
 * US 01.01.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/21c2b6ce-ece2-4d84-a7ea-6db51ebd3622)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/40008996-38bd-4e8f-8a0c-ef77cfd2c7ac)
+
 
 * US 01.02.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/972a5079-f353-4dc8-a22a-271d3b94092f)
+![frame_generic_light (1)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/3dbd4c2f-2524-4791-8ff8-8a0f5a70d8ac)
 
 
 * US 01.03.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/b8793312-8367-473f-94a5-b5d6842f4161)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/0f6d8cb1-c46d-4331-a271-fbabe9d14502)
 
 
 * US 01.04.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/8fa734a7-0fa1-49c5-bdd4-be521580dd4b)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/d94facbb-4e72-4a5f-955d-1a656a52020d)
 
 
 * US 02.01.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/89669211-2203-403c-9d06-d0327359b161)
+![frame_generic_light (1)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/3336dcda-f5dd-43bc-853f-0c6b33cc5986)
 
 
 * US 02.02.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/83b35084-2a09-4c53-a024-eed32c56522e)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/ea40fbeb-32d3-424b-8154-da498bdac705)
 
 
 * US 02.03.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/613347c8-29f5-4f75-a7d8-a520b7f9e20d)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/1f330019-2182-48e1-ae2c-3c9b02c25482)
 
 
 * US 02.04.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/1a4597b0-fad2-4945-bdee-fdc225d6b10d)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/3c1287e4-21ed-4503-9ea1-0d14fbe347ab)
 
 
 * US 02.05.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/97014592-33e0-4772-825c-52f18f0ae645)
+![frame_generic_light (1)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/cb204ab6-0313-417d-a7bb-8d465aff9b6c)
 
 
 * US 02.06.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/7db767af-6388-40c9-8222-61dfe9f7855f)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/cb628d1b-e5f0-40c2-ae97-055dcce28d99)
 
 
 * US 02.07.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/3807d391-7c09-458c-a6c1-407d2ee96f8e)
+![frame_generic_light (1)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/32e17042-7efa-4d08-a5e6-f6bf6a348906)
+
 
 * US 03.01.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/9aef7d6a-1b6b-45f4-ac97-27be8aae66aa)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/48bce8f2-db0d-4e00-b0dc-d5963fe5d420)
+
 
 * US 03.02.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/44215576-19ff-46c3-b9d2-26b4663071b3)
+![frame_generic_light (1)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/4bab3358-94de-45d1-bf0a-ab40e3460b54)
+
 
 * US 03.03.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/d96b0349-4def-47c9-bd6c-83dadff33c0e)
+![frame_generic_light (2)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/5478161f-f89b-412e-b5b8-5e167bb6a598)
+
 
 * US 03.04.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/928eaa1f-1e37-4644-babe-0b555e839d0b)
+![frame_generic_light (3)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/687f57dc-0c69-42a4-9507-e1cef00909af)
+
 
 * US 03.05.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/d922c438-3cdc-44eb-b118-b5ca5b81f923)
+![frame_generic_light (4)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/2fd3ec9f-a644-4a8b-a09b-188b5220c205)
+
 
 * US 04.01.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/4cb1f5d0-aa05-46e0-b025-35a9d4674837)
+![frame_generic_light](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/b42c8ce3-dc4c-4a9d-a2e5-67565d8b60c5)
+
 
 * US 04.02.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/d57bc22e-3008-4fe1-97dd-834d9939623a)
+![frame_generic_light (1)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/53103b59-d998-47b2-8561-28325733419e)
+
 
 * US 04.03.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/66f85c3e-2419-4f59-943a-7ee6c7bc745f)
+![frame_generic_light (2)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/677473f6-5a97-4571-957e-10d0ecb74aa6)
+
 
 * US 05.01.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/a95f0e54-198b-4415-912b-bb3aadb6f08c)
+![frame_generic_light (3)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/fa0f0292-ab83-484b-a1e6-a1591ad4918e)
+
 
 * US 05.02.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/dbd497f7-51db-40db-a244-a8a5966875d2)
+![frame_generic_light (4)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/fd10aff0-c342-457e-8d55-3637ffdcb821)
+
 
 * US 06.01.01
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/abc2351b-f18b-4a64-afd5-83b54e927316)
+![frame_generic_light (5)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/946ff848-5dae-419d-ad58-92f8de1c471a)
 
 
 
