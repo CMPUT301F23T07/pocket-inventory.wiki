@@ -170,8 +170,5 @@ US 02.03.01
 ![Frame 2608248 (2) copy](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/34fe7b7c-98e6-44f1-866c-01dbf131a740)
 ![Frame 2608248 (2)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/7c10416a-fa68-424b-aa70-e81c1f5ed10d)
 ![Frame 2608249 (3)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/c259b0dd-5fa6-4eb7-b623-87806f88d93c)
-
-
-
-
+![Frame 2608249 (4)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/48000455/5beb9af9-cbb9-4167-ae18-36ed28ba4acc)
 
