@@ -152,7 +152,7 @@ US 02.03.01
 </td>
 
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/f5dbed83-6a81-48f8-9d9d-5cd5ebf4013e" alt="Image 4" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/06a3a23c-8683-4d22-8480-08e0b05c6be1" alt="Image 4" 
        width="200px"><br>
        <h2>Edit Item Screen</h2>
        This screen allows the user to edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures).
