@@ -83,7 +83,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| Photograph     | - Keeps photographs of an item<br>- Inform the item and ItemDb class                          | Item, ItemDB  |
+| Photograph     | - Keeps photographs of an item<br>- Inform the item and ItemDB classes                        | Item, ItemDB  |
 
 
 
@@ -96,3 +96,24 @@
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | PhotographDeleteActivity | - Allows user to delete an attached photograph of an item<br>- Inform the photograph class | Photograph |
+
+### SCANNING
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| ItemScan | - Specifies the serial number of an item by automatically identifying the number from an image taken by the camera<br>- Inform the item and ItemDB classes to update its serial number value<br>- Specifies the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information<br>- Inform the Item and ItemDB classes to update its brief description value | Item, ItemDB |
+
+### USER PROFILE
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| UserProfile | - Keeps the username of the user<br>- Keeps the password of the user | |
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| UserProfileDB | - Connects to the Firebase Firestore database<br>- Create a new user profile with a username and password<br>- Update and deleter an existing user in the Firebase Firestore database<br>- Check if the username is unique and if the password matches the one in database using queries | UserProfile |
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| UserProfileActivity | - Displays a window where the user can sign up for the app<br>- Special case: If the user is already a registered member of the app, i.e. the username already exists in the UserProfileDB, displays a login in window<br>- Inform the UserProfile class to update its values<br>- Add the new UserProfile to UserProfileDB | UserProfile, UserProfileDB |
+
