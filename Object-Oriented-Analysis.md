@@ -68,25 +68,22 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| Tag            | - Keeps tag name<br>- Stores the tag under the Item in ItemDB                                 | ItemDB, Item                |
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | ItemAddTag     | - Gets a list of items needing a tag, ItemTagList<br>- Allows user to add tags to ItemTagList<br>- Adds tags to ItemDB using item name | ItemDB, Item                |
 
 
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| AddTagsFragment| - Displays a searchable list of existing tags<br>- Lets user type a new tag name<br>- Sends selected tags back to Tag class<br>- Grabs tags of already existing items from ItemDB for convenient reuse | Tag, ItemDB                            |
+
+### PHOTOGRAPHS
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| Tag            | - Keeps tag names                                                                               | ItemDB, Item                |
-
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| AddTagsFragment| - Displays a searchable list of existing tags<br>- Lets user type a new tag name<br>- Sends selected tags back to its caller |                             |
-
-### PHOTOGRAPH
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| Photograph     | - Keeps photographs of an item                                                                  |                             |
+| Photograph     | - Keeps photographs of an item                                                                  | Item, ItemDB                            |
 
 
 
@@ -98,4 +95,4 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| PhotographDeleteActivity | - Allows user to delete an attached photograph of
+| PhotographDeleteActivity | - Allows user to delete an attached photograph of an item<br>- Inform the photograph class | Photograph |
