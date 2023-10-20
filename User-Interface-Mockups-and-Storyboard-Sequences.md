@@ -158,7 +158,6 @@ US 02.03.01
        This screen allows the user to edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures).
 <br><br>
 <p>US 01.03.01</p>
-
 </td>
   </tr>
 
