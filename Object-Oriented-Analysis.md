@@ -32,7 +32,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemManageStorage | - Creates and stores an ItemList containing all items from ItemDB<br>- Maintains most current attributes of every item in ItemList<br>- Informs ItemDB about changes made in ItemUpdateActivity and ItemDeleteActivity<br>- Informs Item class to update its values<br>- Sends recent ItemList to HomePageActivity for display | ItemDB, Item, HomePageActivity |
+| ItemManageStorage | - Creates and stores an ItemList containing all items from ItemDB<br>- Maintains most current attributes of every item in ItemList<br>- Informs ItemDB about changes made in ItemUpdateActivity and ItemDeleteActivity<br>- Informs Item class to update its values<br>- Sends recent ItemList to HomePageActivity for display | ItemDB, Item, HomePageActivity, ItemUpdateActivity, ItemDeleteActivity |
 
 ### LIST OF ITEMS
 
