@@ -14,7 +14,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemDisplayActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Special case: Displays ItemFilteredList when a filter is selected<br>- Displays an image icon for each item in ItemList<br>- Displays a button for editing items in either ItemUpdateActivity or ItemDeleteActivity | ItemList, ItemUpdateActivity, ItemDeleteActivity, ItemManageStorage, ItemFilterActivity |
+| ItemDisplayActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Special case: Displays ItemFilteredList when a filter is selected<br>- Displays an image icon for each item in ItemList<br>- Displays a button for editing items | ItemList, ItemManageStorage, ItemFilterActivity |
 
 
 
