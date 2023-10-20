@@ -34,6 +34,7 @@
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | ItemManageStorage | - Creates and stores an ItemList containing all items from ItemDB<br>- Maintains most current attributes of every item in ItemList<br>- Informs ItemDB about changes made in ItemUpdateActivity and ItemDeleteActivity<br>- Informs Item class to update its values<br>- Sends recent ItemList to HomePageActivity for display | ItemDB, Item, HomePageActivity |
 
+### LIST OF ITEMS
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
@@ -60,13 +61,13 @@
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | ItemFilterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides options for filtering ItemList by date range, description keywords, make, and tags<br>- Sends filtered ItemList to ItemDisplayActivity and ItemsTotalValue for display | ItemManageStorage, ItemsTotalValue, ItemDisplayActivity |
 
-
+### TOTAL ESTIMATED VALUE
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | ItemsTotalValue | - Displays total estimated value of items<br>- Gets estimated values from ItemList and sums them up to set/display total value<br>- Special case: Gets estimated values from ItemFilteredList and sums them up when a filter is applied | ItemManageStorage, ItemFilteredActivity |
 
-
+### TAGS
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
@@ -84,7 +85,7 @@
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | AddTagsFragment| - Displays a searchable list of existing tags<br>- Lets user type a new tag name<br>- Sends selected tags back to its caller |                             |
 
-
+### PHOTOGRAPH
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
