@@ -35,12 +35,11 @@ US 02.02.01</p>
     <td>
        <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/f5dbed83-6a81-48f8-9d9d-5cd5ebf4013e" alt="Image 4" 
        width="200px"><br>
-       <h2>Add/Edit Item Screen</h2>
-       This screen allows the user to add or edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
+       <h2>Add Item Screen</h2>
+       This screen allows the user to add an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
 <br><br>
 <p>US 01.01.01 <br>
-US 01.02.01<br>
-US 01.03.01</p>
+US 01.02.01</p>
 
 </td>
 <td>
@@ -150,6 +149,16 @@ US 04.02.01</p>
 <p>US 03.03.01 <br>
 US 02.03.01
 </p>
+</td>
+
+<td>
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/f5dbed83-6a81-48f8-9d9d-5cd5ebf4013e" alt="Image 4" 
+       width="200px"><br>
+       <h2>Edit Item Screen</h2>
+       This screen allows the user to edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures).
+<br><br>
+<p>US 01.03.01</p>
+
 </td>
   </tr>
 
