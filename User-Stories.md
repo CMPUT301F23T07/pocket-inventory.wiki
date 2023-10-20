@@ -79,25 +79,32 @@
 
 
 * US 04.01.01
+![screenshot-rocks (16)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/1e662bec-f5d9-409f-8074-e66249181ef7)
 
 
 
 * US 04.02.01
+![screenshot-rocks (17)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/358c7844-9d6d-4338-a69c-1b28eea4445a)
 
 
 
 * US 04.03.01
+![screenshot-rocks (18)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/91ee7d53-fe8c-482f-ba8e-abbb0e48ef23)
 
 
 
 * US 05.01.01
+![screenshot-rocks (19)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/67ec12f5-f0fb-454c-9323-ac5e9099c2b5)
+
 
 
 * US 05.02.01
+![screenshot-rocks (20)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/ce2911fd-173c-40e2-bb7b-d0c5f7e67af7)
 
 
 
 * US 06.01.01
+![screenshot-rocks (21)](https://github.com/CMPUT301F23T07/pocket-inventory/assets/89326039/370d88f8-bc38-4851-bd3c-eb775c49b0c5)
 
 
 
