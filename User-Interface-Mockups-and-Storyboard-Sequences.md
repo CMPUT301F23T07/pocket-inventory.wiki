@@ -1,5 +1,6 @@
 ## User Interface Mockups
 
+Our team worked together to develop the mockup using Figma. You can view our Figma document [here](https://www.figma.com/file/2ybbJKhkycSQKfiH3Qh4Hz/Material-3-Design-Kit-(Community)?type=design&node-id=54637%3A2388&mode=design&t=zTKF34NkcgHeYGQv-1)
 
 <table>
   <tr>
