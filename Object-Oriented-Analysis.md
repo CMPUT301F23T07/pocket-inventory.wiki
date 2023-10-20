@@ -83,7 +83,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| Photograph     | - Keeps photographs of an item                                                                  | Item, ItemDB                            |
+| Photograph     | - Keeps photographs of an item<br>- Inform the item and ItemDb class                          | Item, ItemDB  |
 
 
 
