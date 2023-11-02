@@ -13,6 +13,10 @@ Sheldon Roberts:
 - US 01.03.01
 - US 01.04.01   
 
+Shikhar Arora:
+- US 02.01.01
+- US 02.02.01
+
 Robbie Feng:
 - US 02.05.01 
 - US 02.06.01
