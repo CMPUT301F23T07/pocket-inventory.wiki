@@ -28,3 +28,14 @@ Hanisha Kovvuru:
 
 Youngwoo Choi:
 - US 02.04.01
+
+## Sprint #2 (November 2 to November 9)
+### Main Objective
+Complete all the tasks for the half-way checkpoint. Make changes to the UI and user story functionality as we receive continuous feedback from the TA.
+
+### Assigned User Stories:
+
+Hanisha Kovvuru:
+- US 03.01.01
+- US 03.02.01
+- US 03.03.01
