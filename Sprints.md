@@ -29,13 +29,25 @@ Hanisha Kovvuru:
 Youngwoo Choi:
 - US 02.04.01
 
+### Sprint #1 Review
+- Received TA feedback to improve UI color scheme and add more padding.
+- Received TA feedback to change colors on main page to separate unique elements more
+- Most of the planned user stories were completed. A couple are in review and a couple will carry over into sprint #2.
+- Overall, progress is coming along nicely
+
 ## Sprint #2 (November 2 to November 9)
 ### Main Objective
 Complete all the tasks for the half-way checkpoint. Make changes to the UI and user story functionality as we receive continuous feedback from the TA.
+Less user stories to focus on for this sprint. This gives us time to complete the necessary items for Project Part 3.
 
-### Assigned User Stories:
+### Assigned User Stories and Tasks:
 
 Hanisha Kovvuru:
 - US 03.01.01
 - US 03.02.01
 - US 03.03.01
+
+Sheldon Roberts:
+- US 01.04.01
+- Work on UML diagram
+- 
