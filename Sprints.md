@@ -54,3 +54,8 @@ Sheldon Roberts:
 - Work on UML diagram
 - Add more integration tests
 - Expand the GitHub Wiki
+
+
+Youngwoo Choi:
+
+- US 03.04.01
