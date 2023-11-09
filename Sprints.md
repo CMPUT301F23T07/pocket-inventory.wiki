@@ -32,6 +32,7 @@ Youngwoo Choi:
 ### Sprint #1 Review
 - Received TA feedback to improve UI color scheme and add more padding.
 - Received TA feedback to change colors on main page to separate unique elements more
+- Received TA feedback to make the date selector for "date purchased" to not allow the future dates
 - Most of the planned user stories were completed. A couple are in review and a couple will carry over into sprint #2.
 - Overall, progress is coming along nicely
 
