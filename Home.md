@@ -39,7 +39,7 @@ Team:
 7. User Interface Mockups and Storyboard Sequences:
     - [Updated mockups](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 8. Sprint Planning and Reviews
-    - (Sprint Tracking Document)[]
+    - [Sprint Tracking Document](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/Sprints)
 9. Demonstration (TBA)
 10. Tool Use
     - Consistent use of Pull Requests
