@@ -4,7 +4,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| Item          | - Keeps a brief description of the item<br>- Keeps a date of purchase/acquisition of the item<br>- Keeps make of the item<br>- Keeps model of the item<br>- Keeps serial number of the item (if applicable)<br>- Keeps estimated value of the item<br>- Keeps comments of the item<br>- Keeps tags of the item<br>- Keeps the photograph of the item - Keeps tags associated with the item<br>| Tag                        |
+| Item          | - Keeps a brief description of the item<br>- Keeps a date of purchase/acquisition of the item<br>- Keeps make of the item<br>- Keeps model of the item<br>- Keeps serial number of the item (if applicable)<br>- Keeps estimated value of the item<br>- Keeps comments of the item<br>- Keeps tags of the item<br>- Keeps the photograph of the item - Keeps tags associated with the item<br>|                         |
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
@@ -50,7 +50,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemSelectActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Displays total estimated value from ItemsTotalValue<br>- Allows user to select multiple items, add tags, and delete items<br>- Sends selected items to ItemAddTag or ItemDeleteActivity as appropriate | ItemManageStorage, HomePageActivity, ItemDeleteActivity, ItemAddTag |
+| ItemSelectActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Displays total estimated value from ItemsTotalValue<br>- Allows user to select multiple items, add tags, and delete items<br>- Sends selected items to ItemDeleteActivity as appropriate | ItemManageStorage, HomePageActivity, ItemDeleteActivity |
 
 
 
@@ -63,16 +63,6 @@
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | ItemsTotalValue | - Displays total estimated value of items<br>- Gets estimated values from ItemList and sums them up to set/display total value<br>- Special case: Gets estimated values from ItemFilteredList and sums them up when a filter is applied | ItemManageStorage, ItemFilteredActivity |
-
-### TAGS
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| Tag            | - Keeps tag name<br>- Stores the tag under the Item in ItemDB                                 | ItemDB, Item                |
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemAddTag     | - Gets a list of items needing a tag, ItemTagList<br>- Allows user to add tags to ItemTagList<br>- Adds tags to ItemDB using item name | ItemDB, Item                |
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
