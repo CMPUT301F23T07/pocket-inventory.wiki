@@ -23,5 +23,29 @@ Team:
 1. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 1. [Object-Oriented Analysis](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/Object-Oriented-Analysis)
 
+### Part 3
+1. Addressing Feedback
+    - Tag class was removed from CRC cards and implementation. Tags are now an attribute of Item.
+2. [Code Base](https://github.com/CMPUT301F23T07/pocket-inventory/)
+3. Code Documentation
+    - Every class has Javadoc interface documentation
+    - Every file has a comment describing it's purpose
+4. Test Cases
+    - Intent tests for the completed requirements [here](https://github.com/CMPUT301F23T07/pocket-inventory/tree/main/app/src/androidTest/java/com/example/pocketinventory)
+5. Object-Oriented Design
+    - [UML Class Diagram]()
+6. Product Backlog
+    - [Project Page](https://github.com/orgs/CMPUT301F23T07/projects/1)
+7. User Interface Mockups and Storyboard Sequences:
+    - [Updated mockups](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+8. Sprint Planning and Reviews
+    - (Sprint Tracking Document)[]
+9. Demonstration (TBA)
+10. Tool Use
+    - Consistent use of Pull Requests
+    - No direct pushing to main branch
+    - Tracking user stories in the Project page
+    - Tracking issues in GitHub
+
 
 
