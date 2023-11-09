@@ -49,5 +49,7 @@ Hanisha Kovvuru:
 
 Sheldon Roberts:
 - US 01.04.01
+- US 07.01.01
 - Work on UML diagram
-- 
+- Add more integration tests
+- Expand the GitHub Wiki
