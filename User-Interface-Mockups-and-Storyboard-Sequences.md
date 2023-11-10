@@ -63,7 +63,7 @@ US 02.03.01</p>
 
 <tr>
     <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/7077731d-b9ef-4847-9274-73e34f2b1ca0" alt="Image 7" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/232dd2c4-3702-498c-9c62-7709ecef88ed" alt="Image 7" 
        width="200px"><br>
        <h2>Sort Items Screen</h2>
        This screen allows the user to add or edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
@@ -152,7 +152,7 @@ US 02.03.01
 </td>
 
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/06a3a23c-8683-4d22-8480-08e0b05c6be1" alt="Image 4" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/7077731d-b9ef-4847-9274-73e34f2b1ca0" alt="Image 4" 
        width="200px"><br>
        <h2>Edit Item Screen</h2>
        This screen allows the user to edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures).
