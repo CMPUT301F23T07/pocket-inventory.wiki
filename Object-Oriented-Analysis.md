@@ -59,6 +59,10 @@
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | TagAdapter| - Displays a searchable list of existing tags on the Home Screen<br>- Grabs tags of already existing items from ItemDB for convenient reuse | HomePageActivity, Item|
 
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| ItemAddTagsFragment| - Allows users to add tags to selected items | ItemAdapter, HomePageActivity, Item|
+
 ### PHOTOGRAPHS
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
