@@ -85,7 +85,7 @@ US 02.07.01</p>
     </td>
 
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/122633032/e3ca5056-68b7-4441-9dc6-184736866da5" alt = Image 9" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/122633032/8d5f3a04-aa1e-4eb8-bf60-e6900181f96f" alt = Image 9" 
        width="200px"><br>
        <h2>Add Tag(s) to selection</h2>
        This screen allows the user to select items and conveniently add a set of tags to them.
