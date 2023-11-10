@@ -74,10 +74,10 @@ US 02.04.01
 
 </td>
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/867f49d9-17c1-4f43-ae20-b020a8113618" alt="Image 8" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/34928788-9c61-49a7-b41c-84db7d076e60" alt="Image 8" 
        width="200px"><br>
        <h2>Filter Items Screen</h2>
-       The date selector fragment will assist our users in easily filling out dates on the item forms.
+       The filter items fragment will assist our users in easily putting filters on the specific items they need.
 <br><br>
 <p>US 02.05.01 <br>
 US 02.06.01<br>
