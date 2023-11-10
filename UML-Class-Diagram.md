@@ -1,1 +1,1 @@
-[add class diagram here]
+![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/01da2149-6aea-4cdd-9d7c-c734e9e43f59)
