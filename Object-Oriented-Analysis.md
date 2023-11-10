@@ -1,4 +1,4 @@
-## Classes and Responsibilities
+## Classes and Responsibilities (Updated on Nov 10 to Match the code at this time)
 
 ### ITEMS
 
