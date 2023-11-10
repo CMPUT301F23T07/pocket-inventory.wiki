@@ -9,65 +9,42 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemDB         | - Connects to the Firebase Firestore database<br>- Create, update, read, and delete items in the database | Item                        |
+| ItemDB         | - Connects to the Firebase Firestore database<br>- Create, update, read, and delete items in the database<br>- Keeps track of the current userID | Item                        |
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemDisplayActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Special case: Displays ItemFilteredList when a filter is selected<br>- Displays an image icon for each item in ItemList<br>- Displays a button for editing items | ItemList, ItemManageStorage, ItemFilterActivity |
-
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemUpdateActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Allows editing of displayed items<br>- Validates edits made by the user<br>- Sends changes to ItemManageStorage once edits are made | Item, ItemManageStorage    |
-
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemDeleteActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Allows deleting displayed items<br>- Sends changes to ItemManageStorage once deletions are made | Item, ItemManageStorage    |
-
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemManageStorage | - Creates and stores an ItemList containing all items from ItemDB<br>- Maintains most current attributes of every item in ItemList<br>- Informs ItemDB about changes made in ItemUpdateActivity and ItemDeleteActivity<br>- Informs Item class to update its values<br>- Sends recent ItemList to HomePageActivity for display | ItemDB, Item, HomePageActivity, ItemUpdateActivity, ItemDeleteActivity |
+| ItemAdapter | - Displays item values obtained from ItemList (ItemDB)<br>- Special case: Displays ItemFilteredList when a filter is selected<br>- Displays an image icon for each item in ItemList<br>- Displays a button for adding items<br>- Has selection functionality (i.e., when long pressed on an item we can delete or add tags to selected items) | ItemDB, SelectionViewModel, ItemAddTagsFragment, HomePageActivity |
 
 ### LIST OF ITEMS
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| HomePageActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Displays total estimated value from ItemsTotalValue<br>- Provides options for filtering, sorting, adding tags, and editing items<br>- Allows user to add new items and photographs<br>- Allows user to select, sort, and filter items | ItemManageStorage, ItemsTotalValue, Item, ItemUpdateActivity, ItemDeleteActivity, ItemFilterFragment, ItemSelectActivity, ItemSortFragment, ItemAddPhotograph |
+| HomePageActivity | - Allows the first user to sign up and returning users to log in/ log out - Displays item values obtained from ItemList (from ItemDB)<br>- Displays total estimated value<br>- Provides options for filtering, sorting, selection (delete or add tags to selected items), and editing items<br>- Allows user to add new items and photographs<br>- Allows user to select, sort, and filter items | Item, ItemAdapter, ItemFilterFragment, ItemDB, ItemSorterFragment, UserProfileActivity, CameraActivity|
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemSortFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides sort options for sorting ItemList by date, description, make, tags, and estimated value in ascending or descending order<br>- Sends sorted ItemList to HomePageActivity for display | ItemManageStorage, Item |
-
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemSelectActivity | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Displays total estimated value from ItemsTotalValue<br>- Allows user to select multiple items, add tags, and delete items<br>- Sends selected items to ItemDeleteActivity as appropriate | ItemManageStorage, HomePageActivity, ItemDeleteActivity |
+| ItemSorterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides sort options for sorting ItemList by date, description, make, tags, and estimated value in ascending or descending order<br>- Sends sorted ItemList to HomePageActivity for display | ItemAdapter, Item |
 
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemFilterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides options for filtering ItemList by date range, description keywords, make, and tags<br>- Sends filtered ItemList to ItemDisplayActivity and ItemsTotalValue for display | ItemManageStorage, ItemsTotalValue, ItemDisplayActivity |
+| SelectionViewModel | - Represents the live data of the count of selected items | ItemAdapter |
 
-### TOTAL ESTIMATED VALUE
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemsTotalValue | - Displays total estimated value of items<br>- Gets estimated values from ItemList and sums them up to set/display total value<br>- Special case: Gets estimated values from ItemFilteredList and sums them up when a filter is applied | ItemManageStorage, ItemFilteredActivity |
 
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| AddTagsFragment| - Displays a searchable list of existing tags<br>- Lets user type a new tag name<br>- Sends selected tags back to Tag class<br>- Grabs tags of already existing items from ItemDB for convenient reuse | Tag, ItemDB                            |
+| ItemFilterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides options for filtering ItemList by date range, description keywords, make, and tags<br>- Sends filtered ItemList to ItemDisplayActivity and ItemsTotalValue for display | ItemAdapter, Item, TagAdapter, HomePageActivity |
+
+### TAGS
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| TagAdapter| - Displays a searchable list of existing tags on the Home Screen<br>- Grabs tags of already existing items from ItemDB for convenient reuse | HomePageActivity, Item|
 
 ### PHOTOGRAPHS
 
@@ -97,13 +74,12 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| UserProfile | - Keeps the username of the user<br>- Keeps the password of the user | |
+| UserProfileActivity | - Displays a window where the user can sign up for the app<br>- Special case: If the user is already a registered member of the app, i.e. the username already exists in the FirebaseAuth, displays a login in window<br>- Inform the ItemDB class to update its values<br>- Add the new UserProfile to FirebaseAuth | LoginActivity |
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| UserProfileDB | - Connects to the Firebase Firestore database<br>- Create a new user profile with a username and password<br>- Update and deleter an existing user in the Firebase Firestore database<br>- Check if the username is unique and if the password matches the one in database using queries | UserProfile |
+| LoginActivity | - It allows returning users to sign into their accounts (searches/authenticates the user using FirebaseAuth)<br>- Redirects to sign-up screen when prompted| SignUpActivity |
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| UserProfileActivity | - Displays a window where the user can sign up for the app<br>- Special case: If the user is already a registered member of the app, i.e. the username already exists in the UserProfileDB, displays a login in window<br>- Inform the UserProfile class to update its values<br>- Add the new UserProfile to UserProfileDB | UserProfile, UserProfileDB |
-
+| SignUpActivity | - It allows new users to sign up for the app (adds the user to the FirebaseAuth)<br>- Redirects to the login screen if prompted| LoginActivity |
