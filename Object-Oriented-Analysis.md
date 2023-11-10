@@ -23,6 +23,14 @@
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | HomePageActivity | - Allows the first user to sign up and returning users to log in/ log out - Displays item values obtained from ItemList (from ItemDB)<br>- Displays total estimated value<br>- Provides options for filtering, sorting, selection (delete or add tags to selected items), and editing items<br>- Allows user to add new items and photographs<br>- Allows user to select, sort, and filter items | Item, ItemAdapter, ItemFilterFragment, ItemDB, ItemSorterFragment, UserProfileActivity, CameraActivity|
 
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| ItemAddActivity | - Allows the user to add a new item to the item list<br>- Allows the user to edit an existing item | ItemDB, Item, AddItemCallback |
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| AddItemCallback | - Handles the result of adding an item | Item |
+
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
@@ -38,7 +46,12 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemFilterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides options for filtering ItemList by date range, description keywords, make, and tags<br>- Sends filtered ItemList to ItemDisplayActivity and ItemsTotalValue for display | ItemAdapter, Item, TagAdapter, HomePageActivity |
+| ItemFilterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides options for filtering ItemList by date range, description keywords, make, and tags<br>- Sends filtered ItemList to ItemDisplayActivity and ItemsTotalValue for display | ItemAdapter, Item, TagAdapter, HomePageActivity, ItemFilterFragment_TagFragment |
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| ItemFilterFragment_TagFragment | - Allows the user to filter by tags | Item, ItemFilterFragment |
+
 
 ### TAGS
 
