@@ -47,6 +47,8 @@ Hanisha Kovvuru:
 - US 03.01.01
 - US 03.02.01
 - US 03.03.01
+- Tests for US 02.03.01 & 03.03.01
+- Updated the CRC cards: Make it consistent with current code as Nov 10, 2023
 
 Sheldon Roberts:
 - US 01.04.01
