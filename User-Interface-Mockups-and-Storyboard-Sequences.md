@@ -22,7 +22,7 @@ Our team worked together to develop the mockup using Figma. You can view our Fig
     </td>
 
 <td >
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/8bc22d26-97e5-46b8-ba25-1ec889e09a3e" alt="Image 3" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/edf6efb1-7613-4e11-a25e-ca5242e0756f" alt="Image 3" 
        width="200px"><br>
        <h2>Home Screen</h2>
        This screen allows the user to view the current list of items and their current total estimated value along with buttons to filter and sort.
