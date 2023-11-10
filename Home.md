@@ -33,7 +33,7 @@ Team:
 4. Test Cases
     - Intent tests for the completed requirements [here](https://github.com/CMPUT301F23T07/pocket-inventory/tree/main/app/src/androidTest/java/com/example/pocketinventory)
 5. Object-Oriented Design
-    - [UML Class Diagram]()
+    - [UML Class Diagram](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/UML-Class-Diagram)
 6. Product Backlog
     - [Project Page](https://github.com/orgs/CMPUT301F23T07/projects/1)
 7. User Interface Mockups and Storyboard Sequences:
