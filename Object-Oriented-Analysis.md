@@ -21,7 +21,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| HomePageActivity | - Allows the first user to sign up and returning users to log in/ log out - Displays item values obtained from ItemList (from ItemDB)<br>- Displays total estimated value<br>- Provides options for filtering, sorting, selection (delete or add tags to selected items), and editing items<br>- Allows user to add new items and photographs<br>- Allows user to select, sort, and filter items | Item, ItemAdapter, ItemFilterFragment, ItemDB, ItemSorterFragment, UserProfileActivity, CameraActivity|
+| HomePageActivity | - Allows the first user to sign up and returning users to log in/ log out - Displays item values obtained from ItemList (from ItemDB)<br>- Displays total estimated value<br>- Provides options for filtering, sorting, selection (delete or add tags to selected items), and editing items<br>- Allows user to add new items and photographs<br>- Allows user to select, sort, and filter items | Item, ItemAdapter, ItemFilterFragment, ItemDB, ItemSorterFragment, UserProfileActivity|
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
@@ -60,6 +60,11 @@
 | TagAdapter| - Displays a searchable list of existing tags on the Home Screen<br>- Grabs tags of already existing items from ItemDB for convenient reuse | HomePageActivity, Item|
 
 ### PHOTOGRAPHS
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| CameraActivity     | - Allows the user to use their camera to upload photographs of items<br>- Allows the user to upload photographs of barcodes/serial numbers for scanning | ItemScan, ItemDB, Item, PhotographAddActivity|
+
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
