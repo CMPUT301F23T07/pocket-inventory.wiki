@@ -141,7 +141,7 @@ US 04.02.01</p>
 </td>
 
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/790199b6-c093-462d-8373-77806824ba56" alt="Image 13" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/edf6efb1-7613-4e11-a25e-ca5242e0756f" alt="Image 13" 
        width="200px"><br>
        <h2>Select Items Screen</h2>
        This screen allows the user to long hold an item to initiate the selection process. Any number of items can be selected at once with the option to either delete or add tags to them all.
