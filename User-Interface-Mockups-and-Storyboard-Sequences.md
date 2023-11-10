@@ -5,7 +5,7 @@ Our team worked together to develop the mockup using Figma. You can view our Fig
 <table>
   <tr>
     <td >
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/ec289edc-bca0-400c-a5c8-ca97bf6b1f6b" alt="Image 1" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/81e1c7a3-d2bc-4e45-be36-a430770d94dd" alt="Image 1" 
        width="200px"><br>
        <h2>Registration Screen</h2>
        This screen allows the user to register for the app using a unique username and password
@@ -13,7 +13,7 @@ Our team worked together to develop the mockup using Figma. You can view our Fig
 <p>US 06.01.01</p>
     </td>
 <td style="vertical-align: top;">
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/1c9906f1-93a8-49a8-b7c4-86d541c4f01b" alt="Image 2" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/53662ca8-6587-4835-8153-48ecf1ed25f7" alt="Image 2" 
        width="200px"><br>
        <h2>Login Screen</h2>
        This screen allows the user to input their existing username and password to sign in to the app. If they are not an existing user, there is an option to switch to the sign up page.
@@ -33,7 +33,7 @@ US 02.02.01</p>
 
 <tr>
     <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/f5dbed83-6a81-48f8-9d9d-5cd5ebf4013e" alt="Image 4" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/8eb87345-9d61-44f8-9211-ea3d3399f1af" alt="Image 4" 
        width="200px"><br>
        <h2>Add Item Screen</h2>
        This screen allows the user to add an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
@@ -43,14 +43,14 @@ US 01.02.01</p>
 
 </td>
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/9f357752-ff47-43ee-aace-80bf5b920ea1" alt="Image 5" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/69fae1c8-ce81-40e3-be51-0a2091175a68" alt="Image 5" 
        width="200px"><br>
        <h2>Date Selector</h2>
        The date selector fragment will assist our users in easily filling out dates on the item forms.
     </td>
 
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/5013aa68-135d-4922-8e98-27fd34c6742b" alt="Image 6" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/0fb9e554-260e-40c1-8cd7-7503e7ade7a9" alt="Image 6" 
        width="200px"><br>
        <h2>Delete Item(s) Screen</h2>
        This screen allows the user select and delete items from their pocket inventory.
@@ -63,7 +63,7 @@ US 02.03.01</p>
 
 <tr>
     <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/c200c9da-57a1-42ee-aff9-98716861347e" alt="Image 7" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/7077731d-b9ef-4847-9274-73e34f2b1ca0" alt="Image 7" 
        width="200px"><br>
        <h2>Sort Items Screen</h2>
        This screen allows the user to add or edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
