@@ -62,9 +62,12 @@ Youngwoo Choi:
 - Test cases for US 02.04.01/US 03.04.01
 
 
-
 Shikhar Arora:
 - 02.01.01
 - 02.02.01
 - UML Diagram
 - Tests
+
+### Sprint #2 Review
+- All user stories are completed. Focus is now on finalizing UML/testing for the Project Part 3 Deadline
+- Received TA feedback to edit "Add Item" button positioning
