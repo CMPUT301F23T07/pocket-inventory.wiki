@@ -14,7 +14,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemAdapter | - Displays item values obtained from ItemList (ItemDB)<br>- Special case: Displays ItemFilteredList when a filter is selected<br>- Displays an image icon for each item in ItemList<br>- Displays a button for adding items<br>- Has selection functionality (i.e., when long pressed on an item we can delete or add tags to selected items) | ItemDB, SelectionViewModel, ItemAddTagsFragment, HomePageActivity |
+| ItemAdapter | - Displays item values obtained from ItemList (ItemDB)<br>- Special case: Displays ItemFilteredList (taken care of in HomePageActivity) when a filter is selected<br>- Displays an image icon for each item in ItemList<br>- Displays a button for adding items<br>- Has selection functionality (i.e., when long pressed on an item we can delete or add tags to selected items) | ItemDB, SelectionViewModel, ItemAddTagsFragment, HomePageActivity |
 
 ### LIST OF ITEMS
 
@@ -34,7 +34,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemSorterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides sort options for sorting ItemList by date, description, make, tags, and estimated value in ascending or descending order<br>- Sends sorted ItemList to HomePageActivity for display | ItemAdapter, Item |
+| ItemSorterFragment | - Displays item values obtained from ItemList (from ItemDB)<br>- Provides sort options for sorting ItemList by date, description, make, tags, and estimated value in ascending or descending order<br>- Sends sorted ItemList to HomePageActivity for display | ItemAdapter, Item |
 
 
 
@@ -46,7 +46,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemFilterFragment | - Displays item values obtained from ItemList (from ItemManageStorage)<br>- Provides options for filtering ItemList by date range, description keywords, make, and tags<br>- Sends filtered ItemList to ItemDisplayActivity and ItemsTotalValue for display | ItemAdapter, Item, TagAdapter, HomePageActivity, ItemFilterFragment_TagFragment |
+| ItemFilterFragment | - Displays item values obtained from ItemList (from ItemDB)<br>- Provides options for filtering ItemList by date range, description keywords, make, and tags<br>- Sends filtered ItemList to HomePageActivity for display | ItemAdapter, Item, TagAdapter, HomePageActivity, ItemFilterFragment_TagFragment |
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
