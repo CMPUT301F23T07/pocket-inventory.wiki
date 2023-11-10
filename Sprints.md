@@ -57,5 +57,10 @@ Sheldon Roberts:
 
 
 Youngwoo Choi:
-
 - US 03.04.01
+
+Shikhar Arora:
+- 02.01.01
+- 02.02.01
+- UML Diagram
+- Tests
