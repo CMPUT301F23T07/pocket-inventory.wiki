@@ -31,7 +31,7 @@ Team:
     - Every class has Javadoc interface documentation
     - Every file has a comment describing it's purpose
 4. Test Cases
-    - Intent tests for the completed requirements [here](https://github.com/CMPUT301F23T07/pocket-inventory/tree/main/app/src/androidTest/java/com/example/pocketinventory)
+    - Tests for the completed requirements [here](https://github.com/CMPUT301F23T07/pocket-inventory/tree/main/app/src/androidTest/java/com/example/pocketinventory)
 5. Object-Oriented Design
     - [UML Class Diagram](https://github.com/CMPUT301F23T07/pocket-inventory/wiki/UML-Class-Diagram)
 6. Product Backlog
