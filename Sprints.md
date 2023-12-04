@@ -73,3 +73,25 @@ Shikhar Arora:
 ### Sprint #2 Review
 - All user stories are completed. Focus is now on finalizing UML/testing for the Project Part 3 Deadline
 - Received TA feedback to edit "Add Item" button positioning
+
+## Sprint #3 (November 20 to December 3)
+### Main Objective
+Complete all the tasks for the final checkpoint. Make changes to the UI and user story functionality as we receive continuous feedback from the TA.
+
+
+### Assigned User Stories and Tasks:
+
+Hanisha Kovvuru:
+
+
+Sheldon Roberts:
+
+
+Youngwoo Choi:
+- Test cases for US 05.01.01
+
+Shikhar Arora:
+
+
+### Sprint #3 Review
+
