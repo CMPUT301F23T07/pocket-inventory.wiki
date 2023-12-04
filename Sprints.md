@@ -86,6 +86,9 @@ Hanisha Kovvuru:
 - Updated the CRC cards: Make it consistent with current code (as of Dec 4, 2023)
 
 Sheldon Roberts:
+- US 04.01.01
+- US 04.02.01
+- US 04.03.01
 
 
 Youngwoo Choi:
