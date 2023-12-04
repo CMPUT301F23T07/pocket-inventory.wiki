@@ -25,7 +25,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemAddActivity | - Allows the user to add a new item to the item list<br>- Allows the user to edit an existing item | ItemDB, Item, AddItemCallback |
+| ItemAddActivity | - Allows the user to add a new item to the item list<br>- Allows the user to see an Item's details<br>- Allows the user to edit an existing item<br>- Allows the user to add photographs/images to an item either through camera or gallery<br>- Allows the user to initiate scanning serial number and scanning barcode | ItemDB, Item, AddItemCallback, ScanSerialNumberActivity, CarouselAdapter |
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
@@ -67,30 +67,15 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| CameraActivity     | - Allows the user to use their camera to upload photographs of items<br>- Allows the user to upload photographs of barcodes/serial numbers for scanning | ItemScan, ItemDB, Item, PhotographAddActivity|
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| Photograph     | - Keeps photographs of an item<br>- Inform the item and ItemDB classes                        | Item, ItemDB  |
-
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| PhotographAddActivity | - Allows user to take photos using camera from the app and attach one or more photographs to an item<br>- Allows user to use photos from their photo gallery, and attach one or more photographs to an item<br>- Informs the photograph class | Photograph                   |
-
-
-
-| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
-|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| PhotographDeleteActivity | - Allows user to delete an attached photograph of an item<br>- Inform the photograph class | Photograph |
+| CarouselAdapter | - Adapter for the image carousel<br>- Displays the image taken on camera/gallery to the Item details<br>-Allows for the deletion of the photographs within the item details | ItemAddActivity, Item |
 
 ### SCANNING
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemScan | - Specifies the serial number of an item by automatically identifying the number from an image taken by the camera<br>- Inform the item and ItemDB classes to update its serial number value<br>- Specifies the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information<br>- Inform the Item and ItemDB classes to update its brief description value | Item, ItemDB |
+| ScanSerialNumberActivity | - Specifies the serial number of an item by automatically identifying the number from an image taken by the camera<br>- Inform the Item and ItemAddActivity classes to update its serial number value | ItemAddActivity, Item |
+
+
 
 ### USER PROFILE
 
