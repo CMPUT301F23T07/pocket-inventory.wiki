@@ -33,7 +33,7 @@ US 02.02.01</p>
 
 <tr>
     <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/8eb87345-9d61-44f8-9211-ea3d3399f1af" alt="Image 4" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/8d0dc49f-93e7-496b-9571-2518b56bb64b" alt="Image 4" 
        width="200px"><br>
        <h2>Add Item Screen</h2>
        This screen allows the user to add an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
@@ -50,7 +50,7 @@ US 01.02.01</p>
     </td>
 
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/0fb9e554-260e-40c1-8cd7-7503e7ade7a9" alt="Image 6" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/cbf994b7-011f-4331-be8b-0fc7084f2c6f" alt="Image 6" 
        width="200px"><br>
        <h2>Delete Item(s) Screen</h2>
        This screen allows the user select and delete items from their pocket inventory.
@@ -63,7 +63,7 @@ US 02.03.01</p>
 
 <tr>
     <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/232dd2c4-3702-498c-9c62-7709ecef88ed" alt="Image 7" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/0ab0b229-13f3-4592-9546-689ae94e0836" alt="Image 7" 
        width="200px"><br>
        <h2>Sort Items Screen</h2>
        This screen allows the user to add or edit an item's attributes (make, model, serial number, estimated value, date of purchase, description, comment, tags, and pictures). Camera icons are available for scanning (shown later).
@@ -74,7 +74,7 @@ US 02.04.01
 
 </td>
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/34928788-9c61-49a7-b41c-84db7d076e60" alt="Image 8" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/182d4e27-8a46-4977-b902-27b629ef36d1" alt="Image 8" 
        width="200px"><br>
        <h2>Filter Items Screen</h2>
        The filter items fragment will assist our users in easily putting filters on the specific items they need.
