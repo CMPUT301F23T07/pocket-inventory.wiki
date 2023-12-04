@@ -1,1 +1,1 @@
-![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/01da2149-6aea-4cdd-9d7c-c734e9e43f59)
+![image](https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/62e0f806-6c18-4643-9649-23f6b2d29850)
