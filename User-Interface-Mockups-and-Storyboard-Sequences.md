@@ -131,7 +131,7 @@ US 04.02.01</p>
 
 <tr>
     <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/0b2b4d79-3dec-4eaa-9a76-6c4cf082cbb8" alt="Image 13" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/eafded35-ed43-4375-907a-fd0be13e298c" alt="Image 13" 
        width="200px"><br>
        <h2>Capture Image Screen</h2>
        This screen allows the user to capture an image in the app and have it uploaded to their item's attributes.
