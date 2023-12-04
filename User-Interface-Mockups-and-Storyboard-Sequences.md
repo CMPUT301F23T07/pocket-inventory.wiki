@@ -99,7 +99,7 @@ US 03.02.01</p>
 
 <tr>
     <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/0b2b4d79-3dec-4eaa-9a76-6c4cf082cbb8" alt="Image 10" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/ff36011b-2773-4a26-8117-a4b5f0830402" alt="Image 10" 
        width="200px"><br>
        <h2>Scan Description From Barcode Screen</h2>
        This screen allows the user to scan a barcode for the item they are currently adding. The item's description will be automatically filled out.
@@ -109,7 +109,7 @@ US 03.02.01</p>
 
 </td>
 <td>
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/3bc3434d-7d81-4db6-8cf6-27f8f490450c" alt="Image 11" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/215d31cd-e90a-4646-b313-a9d4eff8dc3e" alt="Image 11" 
        width="200px"><br>
        <h2>Scan Serial Number Screen</h2>
        This screen allows the user to scan a serial number from an image to automatically have it filled out in the add/edit screen.
@@ -118,7 +118,7 @@ US 03.02.01</p>
 </td>
 
 <td >
-       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/52471071/fb3d9732-d8f6-4d87-a2da-b4e5d1b9d6ea" alt="Image 12" 
+       <img src="https://github.com/CMPUT301F23T07/pocket-inventory/assets/47639475/e2887cf2-952f-4b29-a83b-ca48416e1068" alt="Image 12" 
        width="200px"><br>
        <h2>Upload Image Selector</h2>
        Give the user the option to either upload an image from their gallery or capture an image with the camera.
