@@ -25,7 +25,7 @@
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
-| ItemAddActivity | - Allows the user to add a new item to the item list<br>- Allows the user to see an Item's details<br>- Allows the user to edit an existing item<br>- Allows the user to add photographs/images to an item either through camera or gallery<br>- Allows the user to initiate scanning serial number and scanning barcode | ItemDB, Item, AddItemCallback, ScanSerialNumberActivity, CarouselAdapter |
+| ItemAddActivity | - Allows the user to add a new item to the item list<br>- Allows the user to see an Item's details<br>- Allows the user to edit an existing item<br>- Allows the user to add photographs/images to an item either through camera or gallery<br>- Allows the user to delete image/s of an item<br>- Allows the user to initiate scanning serial number and scanning barcode | ItemDB, Item, AddItemCallback, ScanSerialNumberActivity, CarouselAdapter |
 
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
