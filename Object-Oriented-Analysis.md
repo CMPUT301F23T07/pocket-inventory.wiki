@@ -90,3 +90,8 @@
 | **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
 |----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | SignUpActivity | - It allows new users to sign up for the app (adds the user to the FirebaseAuth)<br>- Redirects to the login screen if prompted| LoginActivity |
+
+| **Class Name** | **Responsibilities**                                                                           | **Collaborators**           |
+|----------------|-----------------------------------------------------------------------------------------------|-----------------------------|
+| CaptureAct| - It allows scan the barcodes into their app.| CaptureActivity|
+
