@@ -88,6 +88,7 @@ Sheldon Roberts:
 
 
 Youngwoo Choi:
+- Bugfix for US 05.01.01
 - Test cases for US 05.01.01
 
 Shikhar Arora:
