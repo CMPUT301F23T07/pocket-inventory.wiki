@@ -82,7 +82,8 @@ Complete all the tasks for the final checkpoint. Make changes to the UI and user
 ### Assigned User Stories and Tasks:
 
 Hanisha Kovvuru:
-
+- US 05.01.01
+- Updated the CRC cards: Make it consistent with current code (as of Dec 4, 2023)
 
 Sheldon Roberts:
 
